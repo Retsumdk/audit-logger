@@ -1,4 +1,4 @@
-import type { AuditEntry, AuditStore } from "../types";
+import type { AuditEntry, AuditStore } from "../types.js";
 
 /** In-memory store. Entries are kept in insertion order. */
 export class MemoryStore implements AuditStore {

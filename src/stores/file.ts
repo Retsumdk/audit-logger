@@ -1,6 +1,6 @@
 import { appendFile } from "node:fs/promises";
 import { existsSync, readFileSync } from "node:fs";
-import type { AuditEntry, AuditStore } from "../types";
+import type { AuditEntry, AuditStore } from "../types.js";
 
 /**
  * Append-only JSONL store. Each entry is one line. Writes are O(1) appends;

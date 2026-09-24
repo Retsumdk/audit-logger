@@ -1,6 +1,6 @@
-import type { AuditEntry, AuditEvent, AuditFilter, AuditStats, AuditStore, VerifyResult } from "./types";
-import { buildEntry, verifyChain } from "./hash";
-import { MemoryStore } from "./stores/memory";
+import type { AuditEntry, AuditEvent, AuditFilter, AuditStats, AuditStore, VerifyResult } from "./types.js";
+import { buildEntry, verifyChain } from "./hash.js";
+import { MemoryStore } from "./stores/memory.js";
 
 /** Options for constructing an {@link AuditLogger}. */
 export interface AuditLoggerOptions {

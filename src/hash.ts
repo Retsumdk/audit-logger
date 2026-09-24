@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import type { AuditEntry, AuditEvent, VerifyResult } from "./types";
+import type { AuditEntry, AuditEvent, VerifyResult } from "./types.js";
 
 /** Deterministic, order-stable canonical serialization of an entry's fields. */
 export function canonicalize(input: {

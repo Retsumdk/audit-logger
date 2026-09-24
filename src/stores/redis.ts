@@ -1,10 +1,11 @@
-import type { AuditEntry, AuditStore } from "../types";
+import type { AuditEntry, AuditStore } from "../types.js";
 import type { Redis } from "ioredis";
 
 async function connect(redis: string | Redis): Promise<Redis> {
   if (typeof redis === "string") {
-    const { default: RedisClient } = await import("ioredis");
-    return new RedisClient(redis);
+    const mod = await import("ioredis");
+    const RedisClient = (mod as { default?: unknown }).default ?? mod;
+    return new (RedisClient as new (url: string) => Redis)(redis);
   }
   return redis;
 }

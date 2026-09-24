@@ -1,5 +1,5 @@
-import type { AuditLogger } from "./logger";
-import type { AuditEvent } from "./types";
+import type { AuditLogger } from "./logger.js";
+import type { AuditEvent } from "./types.js";
 
 /**
  * Minimal HTTP server exposing the audit logger over JSON endpoints.

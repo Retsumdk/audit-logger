@@ -6,10 +6,10 @@
  * utilities, and all types.
  */
 
-export { AuditLogger } from "./logger";
-export type { AuditLoggerOptions } from "./logger";
-export { MemoryStore, FileStore, RedisStore } from "./stores";
-export { buildEntry, hashEntry, verifyChain, canonicalize } from "./hash";
+export { AuditLogger } from "./logger.js";
+export type { AuditLoggerOptions } from "./logger.js";
+export { MemoryStore, FileStore, RedisStore } from "./stores/index.js";
+export { buildEntry, hashEntry, verifyChain, canonicalize } from "./hash.js";
 export type {
   AuditEntry,
   AuditEvent,
@@ -17,5 +17,5 @@ export type {
   AuditStats,
   AuditStore,
   VerifyResult,
-} from "./types";
-export { createServer } from "./server";
+} from "./types.js";
+export { createServer } from "./server.js";

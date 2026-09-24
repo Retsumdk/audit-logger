@@ -1,6 +1,6 @@
-import { AuditLogger } from "./logger";
-import { FileStore } from "./stores/file";
-import { createServer } from "./server";
+import { AuditLogger } from "./logger.js";
+import { FileStore } from "./stores/file.js";
+import { createServer } from "./server.js";
 
 const HELP = `audit-logger — immutable, tamper-evident audit trail
 
