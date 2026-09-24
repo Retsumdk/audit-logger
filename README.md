@@ -71,6 +71,14 @@ Key guarantees:
 bun add audit-logger
 ```
 
+> This package is not published to npm. Install from GitHub:
+>
+> ```bash
+> npm install github:Retsumdk/audit-logger
+> ```
+>
+> The repo ships a `prepare` script, so the git install compiles `dist/` automatically.
+
 Or clone and develop locally:
 
 ```bash
